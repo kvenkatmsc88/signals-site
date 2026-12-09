@@ -124,5 +124,12 @@
     "path": "reports/Post-Market/2026-12-08-pm-signals.html",
     "report_path": "reports/Post-Market/2026-12-08-pm-report.html",
     "slug": "2026-12-08-pm"
+  },
+  {
+    "date": "Dec 09, 2026",
+    "label": "Post-Close",
+    "path": "reports/Post-Market/2026-12-09-pm-signals.html",
+    "report_path": "reports/Post-Market/2026-12-09-pm-report.html",
+    "slug": "2026-12-09-pm"
   }
 ]
